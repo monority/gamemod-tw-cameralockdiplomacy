@@ -36,4 +36,4 @@ The repository contains the packaged `camera_lock_diplomacy.pack` file and its p
 
 ## License
 
-No license file is included in this repository.
+MIT. See LICENSE.
