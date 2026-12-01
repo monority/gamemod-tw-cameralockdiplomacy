@@ -1,26 +1,28 @@
 # Disable Camera Diplomacy Focus
 
-A Total War: WARHAMMER III mod that stops the campaign camera from automatically recentering while you use the diplomacy panel.
+A Total War: WARHAMMER III mod that stops the campaign camera from recentring while the diplomacy panel is open.
 
-## Features
+## What it does
 
-- Keep the campaign camera where it was when opening, closing, or navigating diplomacy.
-- Prevent unwanted camera movement when another faction initiates diplomacy.
-- Keep the manual **Select and move to faction** action available.
-- Enable or disable the mod during an ongoing campaign.
+- Keeps the camera where it was when opening, closing, or navigating diplomacy.
+- Prevents camera movement when another faction initiates diplomacy.
+- Keeps the manual Select and move to faction action available.
+- Can be enabled or disabled during an ongoing campaign.
 
 ## Requirements
 
 - Total War: WARHAMMER III.
-- Steam Workshop support for automatic mod installation and updates.
+- Steam Workshop for automatic installation and updates.
 
 ## Installation
 
-Subscribe to [Disable Camera Diplomacy Focus on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3620673720), then enable it in the game's mod manager. Steam installs and updates the packaged `.pack` file.
+Subscribe to Disable Camera Diplomacy Focus on Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3620673720
+
+Then enable it in the game's mod manager. Steam installs and updates the packaged `.pack` file.
 
 ## Configuration
 
-This mod has no user-facing configuration options. Enable or disable it through the game's mod manager.
+There are no user-facing settings. Enable or disable the mod through the game's mod manager.
 
 ## Compatibility
 
@@ -30,11 +32,7 @@ This mod has no user-facing configuration options. Enable or disable it through 
 
 ## Development
 
-This repository contains the packaged `camera_lock_diplomacy.pack` file and its preview image. Mod source files and a build pipeline are not included.
-
-## Links
-
-- [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3620673720)
+The repository contains the packaged `camera_lock_diplomacy.pack` file and its preview image. Source files and a build pipeline are not included.
 
 ## License
 
